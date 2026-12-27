@@ -7,7 +7,8 @@
 # and runs its setup.sh. There are no secrets in this file: the client ID below is public, and
 # only accounts with access to the repository get anything.
 #
-# Source: installer/install.sh in the private repository; this is a published copy.
+# This is the only copy. It relies on one thing in the private repository: setup.sh in its root,
+# which reads LMS_GITHUB_USER to offer the SSH keys of the account that signed in.
 
 set -euo pipefail
 
